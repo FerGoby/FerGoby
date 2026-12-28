@@ -25,3 +25,32 @@ TOTVS Protheus · ERP Sankhya · Implantação de Sistemas · Onboarding · Go-L
 - LinkedIn: https://www.linkedin.com/in/fernandogoby
 - E-mail: chinese21@gmail.com
 - Juiz de Fora, MG, Brasil · Trabalho remoto
+
+---
+# Hi, I'm Fernando Goby 👋
+
+**ERP Support & Implementation Analyst | Customer Success | Onboarding**
+
+15+ years of experience in ERP implementation, technical and functional support, user training and Customer Success with **TOTVS Protheus** and **Sankhya**. Requirements gathering, process analysis, system configuration, new-client onboarding, go-live and post-go-live, ticket management and SLA.
+
+Advanced use of AI in professional daily work: prompt engineering, agents, business apps and automations.
+
+## 🛠️ Skills
+TOTVS Protheus · Sankhya ERP · Systems Implementation · Onboarding · Go-Live · Technical Support L1/L2 · Customer Success · SQL · Power BI · REST API · Backoffice · Team Management · Automation · Artificial Intelligence · Base44 (no-code/low-code)
+
+## 📱 Apps I built (Base44)
+- **[Conviva](https://github.com/FerGoby/conviva)** — condominium communication: requests, suggestions and complaints with instant notifications. [App](https://conviva.base44.app)
+- **[PocketSales @G](https://github.com/FerGoby/pocketsales)** — mobile-optimized sales and commission management. [App](https://nivasale.base44.app)
+- **[Cross Sell Intelligence](https://github.com/FerGoby/cross-sell-intelligence)** — purchase-history analysis to spot cross-sell opportunities. [App](https://cross-sell-core.base44.app)
+- **[LeadFinder Pro](https://github.com/FerGoby/leadfinder-pro)** — commercial prospecting by location and segment, exporting to Excel/PDF/Word. [App](https://leadhunter21.base44.app)
+- **[ProjectPro](https://github.com/FerGoby/projectpro)** — project and task management for teams. [App](https://gestorgoby.base44.app)
+
+## 🎓 Education
+- Systems Engineering — Granbery
+- Business Administration — UNICSUM
+- Postgraduate degree in Financial Management and Controllership
+
+## 📫 Contact
+- LinkedIn: https://www.linkedin.com/in/fernandogoby
+- Email: chinese21@gmail.com
+- Juiz de Fora, MG, Brazil · Remote work
