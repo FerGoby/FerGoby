@@ -1,3 +1,31 @@
+# 🚀 Expert em IA aplicada a negócios | AI Expert for Business
+
+## 🇧🇷 Português
+
+**Expert em Inteligência Artificial aplicada a negócios** — transformo IA em resultado prático: aplicativos, automações e processos mais inteligentes para empresas que querem ganhar tempo, reduzir custos e vender mais.
+
+- 🤖 **Aplicativos empresariais com IA** — construo apps de negócio com IA (Base44), do conceito ao ar, focados em resolver problemas reais de gestão, vendas e operação.
+- ⚙️ **Automação de processos** — automatizo rotinas manuais e repetitivas com agentes, prompts avançados e integrações, liberando equipes para o trabalho estratégico.
+- 🏢 **Implantação de IA em empresas** — ajudo empresas a adotar IA no dia a dia: diagnóstico de oportunidades, desenho de soluções, implantação, treinamento e acompanhamento.
+- 🧩 **15+ anos de implantação e suporte ERP** — experiência sólida em **TOTVS Protheus** e **Sankhya**: levantamento de requisitos, parametrização, onboarding, go-live, suporte e Customer Success.
+- 📱 **5 aplicativos no ar** — produtos reais em produção construídos com IA, listados abaixo.
+
+> IA + ERP + conhecimento profundo de processos de negócio: essa combinação é o meu diferencial.
+
+## 🇺🇸 English
+
+**AI Expert for Business** — I turn AI into practical results: business apps, automations and smarter processes for companies that want to save time, cut costs and sell more.
+
+- 🤖 **AI-powered business apps** — I build business applications with AI (Base44), from concept to launch, focused on real management, sales and operations problems.
+- ⚙️ **Process automation** — I automate manual, repetitive routines with agents, advanced prompting and integrations, freeing teams for strategic work.
+- 🏢 **AI implementation in companies** — I help companies adopt AI in their daily operations: opportunity assessment, solution design, rollout, training and follow-up.
+- 🧩 **15+ years of ERP implementation & support** — deep experience with **TOTVS Protheus** and **Sankhya**: requirements gathering, system configuration, onboarding, go-live, support and Customer Success.
+- 📱 **5 live apps** — real products in production built with AI, listed below.
+
+> AI + ERP + deep business-process knowledge: that combination is my edge.
+
+---
+
 # Olá, eu sou Fernando Goby 👋
 
 **Analista de Suporte e Implantação ERP | Customer Success | Onboarding**
